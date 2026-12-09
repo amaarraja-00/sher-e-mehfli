@@ -1,0 +1,221 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background: linear-gradient(160deg, #0c4a6e 0%, #0284c7 48%, #7dd3fc 100%);
+  min-height: 100vh;
+  color: #f8fafc;
+}
+
+.sky-canvas {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px 16px;
+}
+
+.phone-shell {
+  width: 100%;
+  max-width: 410px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.top-meta {
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  font-weight: 600;
+  color: #e0f2fe;
+}
+
+.framed-card {
+  width: 100%;
+  border: 1.5px solid rgba(255, 255, 255, 0.45);
+  border-radius: 26px;
+  padding: 26px 20px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 20px 45px rgba(7, 89, 133, 0.35);
+  text-align: center;
+}
+
+.poet-urdu {
+  font-family: "Noto Nastaliq Urdu", serif;
+  font-size: 20px;
+  line-height: 1.9;
+  color: #ffffff;
+}
+
+.poet-english {
+  font-size: 13px;
+  font-weight: 600;
+  color: #e0f2fe;
+  margin-top: -2px;
+}
+
+.ornament {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 12px auto 18px;
+  color: #bae6fd;
+}
+
+.ornament span {
+  height: 1px;
+  width: 36px;
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.urdu-stanza {
+  margin: 14px 0 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.urdu-line {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.urdu-word {
+  position: relative;
+  font-family: "Noto Nastaliq Urdu", serif;
+  font-size: 26px;
+  line-height: 2.1;
+  cursor: pointer;
+  border-bottom: 1.5px dotted rgba(255, 255, 255, 0.65);
+  transition: color 0.2s, transform 0.2s;
+}
+
+.urdu-word:hover,
+.urdu-word.active {
+  color: #fef08a;
+  transform: translateY(-2px);
+}
+
+.word-tooltip {
+  position: absolute;
+  bottom: 105%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #0f172a;
+  color: #f8fafc;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.3;
+  padding: 6px 10px;
+  border-radius: 8px;
+  white-space: nowrap;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  z-index: 20;
+  pointer-events: none;
+}
+
+.roman-block {
+  font-size: 13px;
+  font-weight: 500;
+  color: #f0f9ff;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.english-block {
+  font-family: "Cormorant Garamond", serif;
+  font-style: italic;
+  font-size: 16px;
+  color: #e0f2fe;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.pill-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  padding: 8px 16px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.pill-btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.drawer-box {
+  background: rgba(12, 74, 110, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 14px;
+  padding: 12px 14px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #f0f9ff;
+  width: 100%;
+}
+
+.word-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
+
+.word-chip {
+  background: rgba(255, 255, 255, 0.14);
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.tip-text {
+  font-size: 11px;
+  color: #bae6fd;
+  line-height: 1.4;
+}
+
+.refresh-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #ffffff;
+  color: #0369a1;
+  border: none;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 12px 24px;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(7, 89, 133, 0.25);
+  transition: transform 0.15s;
+}
+
+.refresh-btn:hover {
+  transform: scale(1.03);
+}
